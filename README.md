@@ -86,8 +86,8 @@ Building systems that are **reliable, scalable & production-ready**
 
 </div>
 
-<a href="https://sandeepkulkarni77.github.io/Terminal-game/">
-  🎮 Play My Terminal Game
-</a>
+<p align="center">
+  <a href="https://sandeepkulkarni77.github.io/Terminal-game/">▶ Play the game</a>
+</p>
 
 
