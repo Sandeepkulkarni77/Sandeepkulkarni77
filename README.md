@@ -85,3 +85,11 @@ Building systems that are **reliable, scalable & production-ready**
 </p>
 
 </div>
+
+<div align="right">
+  <a href="https://sandeepkulkarni77.github.io/terminal-game/">
+    🎮 Play My Terminal Game
+  </a>
+</div>
+
+
